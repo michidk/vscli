@@ -1,10 +1,24 @@
-# vscli
+<h1 align="center">vscli</h1>
 
-[![MIT License](https://img.shields.io/crates/l/vscli)](https://choosealicense.com/licenses/mit/) [![Continuous integration](https://github.com/michidk/vscli/actions/workflows/ci.yml/badge.svg)](https://github.com/michidk/vscli/actions/workflows/ci.yml)
+<p align="center">
+  A CLI/TUI that makes it easy to launch <a href="https://code.visualstudio.com/">Visual Studio Code</a> <a href="https://containers.dev/">dev containers</a>.<br>
+  Also supports other editors like <a href="https://www.cursor.com/">Cursor</a>.
+</p>
 
-A CLI/TUI which makes it easy to launch [Visual Studio Code](https://code.visualstudio.com/) (vscode) [dev containers](https://containers.dev/). Also supports other editors like [Cursor](https://www.cursor.com/).
+<p align="center">
+  <a href="#installation">Install</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="https://github.com/michidk/vscli/releases">Releases</a>
+</p>
 
-![Screenshot showing the recent UI feature.](.github/images/recent.png)
+<p align="center">
+  <a href="https://choosealicense.com/licenses/mit/"><img src="https://img.shields.io/crates/l/vscli" alt="MIT License"></a>
+  <a href="https://github.com/michidk/vscli/actions/workflows/ci.yml"><img src="https://github.com/michidk/vscli/actions/workflows/ci.yml/badge.svg" alt="Continuous integration"></a>
+</p>
+
+<p align="center">
+  <img src=".github/images/recent.png" width="800" alt="Interactive list of recent workspaces">
+</p>
 
 Read [here](https://blog.lohr.dev/launching-dev-containers) about the journey of reverse engineering Microsoft's dev container CLI in order to make this.
 
