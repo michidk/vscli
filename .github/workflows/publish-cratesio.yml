@@ -33,6 +33,7 @@ defaults:
 jobs:
   validate-tag:
     name: Validate selected tag
+    # renovate: datasource=github-runners depName=ubuntu
     runs-on: ubuntu-26.04
     steps:
       - name: Require a release tag
@@ -47,6 +48,7 @@ jobs:
   publish-cratesio:
     name: Publish to crates.io
     needs: validate-tag
+    # renovate: datasource=github-runners depName=ubuntu
     runs-on: ubuntu-26.04
     environment: publish-crates.io
     steps:
