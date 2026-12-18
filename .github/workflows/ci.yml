@@ -67,6 +67,7 @@ jobs:
 
   lints:
     name: Lints
+    # renovate: datasource=github-runners depName=ubuntu
     runs-on: ubuntu-26.04
     steps:
       - name: Checkout sources
