@@ -42,7 +42,7 @@ jobs:
 
 
       - name: Install cargo-llvm-cov
-        uses: taiki-e/install-action@cca464275180a539ef6913994985122b9923f8a8 # cargo-llvm-cov
+        uses: taiki-e/install-action@23557c57f46482e50a1fa6724cd4a31a2d58ed15 # cargo-llvm-cov
 
       - name: Test and generate coverage
         run: >-
