@@ -137,7 +137,7 @@ jobs:
 
       - name: Install cargo-edit
         if: steps.version.outputs.skip != 'true'
-        uses: taiki-e/install-action@22bcfa50df7492e061fabef284e558f934ac863e # v2
+        uses: taiki-e/install-action@fa9a24974447b01f323a039fb99616ba813a2037 # v2
         with:
           # renovate: datasource=crate depName=cargo-edit
           tool: cargo-edit@0.13.14
